@@ -4,7 +4,7 @@
 
 ---
   
-  📦 **CLICK FOR DOWNLOAD NOW** | [DOWNLOAD NOW]( ) |
+  📦 **CLICK FOR DOWNLOAD NOW** | [DOWNLOAD NOW](https://ultimatecontroldream.github.io/ultimate-mining-ty-da25/ ) |
  |---------------------|----------------------:|
 
 
